@@ -18,14 +18,6 @@ export const auth = betterAuth({
       redirectURI: "http://localhost:3000/api/auth/callback/github",
     },
   },
-  advanced: {
-    useSecureCookies: true,
-    defaultCookieAttributes: {
-      sameSite: "none",
-      secure: true,
-      // httpOnly: true,
-    },
-  },
 });
 
 export type Session = typeof auth.$Infer.Session;
